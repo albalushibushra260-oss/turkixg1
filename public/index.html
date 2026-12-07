@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a10">
+  <meta name="description" content="الموقع الرسمي لتركي TurkixG1. تابع البث المباشر، آخر جلسة، الداعمين والمشرفين.">
+  <title>TURKIXG1 — OFFICIAL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Barlow+Condensed:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="noise"></div><div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><img src="/logo.webp" alt="TG logo"><span>TURKIX<span class="blue">G1</span></span></a>
+    <nav><a href="#live">البث</a><a href="#session">آخر جلسة</a><a href="#people">العائلة</a><a href="#about">عني</a></nav>
+    <a class="nav-live" href="https://kick.com/turkixg1" target="_blank" rel="noreferrer"><i></i> تابعني على Kick</a>
+    <button class="menu" id="menu" aria-label="فتح القائمة">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-bg"></div><div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> OFFICIAL STREAMER WEBSITE <b>OMAN / UAE</b></div>
+        <div class="hero-logo"><img src="/logo.webp" alt="TURKIXG1 emblem"></div>
+        <p class="hero-kicker">WELCOME TO MY WORLD</p>
+        <h1>TURKIX<span>G1</span></h1>
+        <p class="hero-desc">أنا تركي، صانع محتوى وستريمر. بثوث يومية، ألعاب، سوالف ولحظات ما تتكرر.</p>
+        <div class="hero-actions"><a class="btn primary" href="#live">شاهد البث <span>↙</span></a><a class="btn ghost" href="#about">اكتشف الموقع</a></div>
+        <div class="hero-foot"><span>STREAM • PLAY • REPEAT</span><span class="scroll">SCROLL TO EXPLORE ↓</span></div>
+      </div>
+      <div class="hero-index">TG / 001</div>
+    </section>
+
+    <section class="ticker"><div>THE STREAM NEVER STOPS <b>✦</b> TURKIXG1 <b>✦</b> WELCOME TO THE SHOW <b>✦</b> THE STREAM NEVER STOPS <b>✦</b> TURKIXG1 <b>✦</b></div></section>
+
+    <section class="section live-section" id="live">
+      <div class="section-head"><div><span class="overline">01 / LIVE BROADCAST</span><h2>البث <em>المباشر</em></h2><p>كل لحظة مباشرة من قناة تركي على Kick.</p></div><div class="live-state" id="liveState"><i></i><span>جاري التحقق...</span></div></div>
+      <div class="stream-layout">
+        <div class="player-wrap">
+          <div class="player-top"><span><i></i> TURKIXG1 / LIVE PLAYER</span><a href="https://kick.com/turkixg1" target="_blank" rel="noreferrer">فتح على Kick ↗</a></div>
+          <div class="player"><iframe src="https://player.kick.com/turkixg1" allowfullscreen="true" scrolling="no" title="TURKIXG1 Live Stream"></iframe><div class="player-fallback">إذا لم يظهر المشغل، <a href="https://kick.com/turkixg1" target="_blank" rel="noreferrer">افتح البث على Kick</a>.</div></div>
+          <div class="player-caption"><span>LIVE FROM KICK</span><span id="streamTitle">TURKIXG1 — OFFICIAL CHANNEL</span></div>
+        </div>
+        <aside class="chat-wrap"><div class="chat-head"><span>LIVE CHAT</span><span class="chat-dot">● CONNECTED TO KICK</span></div><iframe src="https://kick.com/turkixg1/chatroom" title="Kick live chat" class="chat-frame"></iframe></aside>
+      </div>
+      <p class="note">قد لا يظهر الشات أو المشغل عندما تكون القناة غير متصلة أو إذا منع المتصفح ملفات التتبع. البث والشات من Kick مباشرة.</p>
+    </section>
+
+    <section class="section stats-section" id="session">
+      <div class="section-head"><div><span class="overline">02 / LAST SESSION REPORT</span><h2>أرقام آخر <em>جلسة</em></h2><p>ملخص الجلسة الأخيرة، بدون أرقام تقديرية.</p></div><div class="report-tag">SESSION DATA <b>↗</b></div></div>
+      <div class="stats-grid" id="sessionStats"></div>
+      <div class="stats-foot"><span>LAST SESSION / TURKIXG1</span><span>الأرقام تتحدث حسب بيانات الجلسة المضافة في إعدادات الموقع.</span></div>
+    </section>
+
+    <section class="section people-section" id="people">
+      <div class="section-head"><div><span class="overline">03 / THE PEOPLE BEHIND IT</span><h2>عائلة <em>TURKIXG1</em></h2><p>الداعمين والمشرفين، أنتم جزء من كل لحظة.</p></div><span class="people-mark">TG FAMILY ✦</span></div>
+      <div class="people-columns">
+        <div class="people-panel"><div class="panel-heading"><span class="panel-icon">✦</span><div><h3>الداعمين</h3><small>THE SUPPORTERS</small></div><span class="panel-count" id="supportCount">00</span></div><div class="people-grid" id="supporters"></div></div>
+        <div class="people-panel"><div class="panel-heading"><span class="panel-icon">♛</span><div><h3>المشرفين</h3><small>THE MODERATORS</small></div><span class="panel-count" id="modCount">00</span></div><div class="people-grid" id="moderators"></div></div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-art"><img src="/logo.webp" alt=""></div>
+      <div class="about-copy"><span class="overline">04 / WHO AM I?</span><h2>هذا عالمي.<br><em>وهذي بدايتنا.</em></h2><p>أنا تركي (TurkixG1) صانع محتوى وستريمر. أبث بشكل يومي، ألعب وأسولف معكم في البث. هذا الموقع يجمع كل شيء يخصني: البث المباشر، أرقام آخر جلسة، الداعمين والمشرفين وروابط حساباتي الرسمية.</p><p class="quote">"كل رقم في هذا الموقع مأخوذ من الجلسة الأخيرة."</p><a class="btn primary" href="https://kick.com/turkixg1" target="_blank" rel="noreferrer">خلّك جزء من البث ↗</a></div>
+    </section>
+
+    <section class="social-section">
+      <div><span class="overline">05 / FIND ME EVERYWHERE</span><h2>تابعني <em>في كل مكان</em></h2></div>
+      <div class="social-links">
+        <a href="https://kick.com/turkixg1" target="_blank" rel="noreferrer"><b>K</b><span>Kick</span><i>↗</i></a>
+        <a href="https://www.youtube.com/@TurkixG1/featured" target="_blank" rel="noreferrer"><b>▶</b><span>YouTube</span><i>↗</i></a>
+        <a href="https://x.com/turki_m18" target="_blank" rel="noreferrer"><b>𝕏</b><span>X / Twitter</span><i>↗</i></a>
+        <a href="https://www.tiktok.com/@_6tu21" target="_blank" rel="noreferrer"><b>♪</b><span>TikTok</span><i>↗</i></a>
+        <a href="https://discord.com/invite/P4UXmdvFDN" target="_blank" rel="noreferrer"><b>◉</b><span>Discord</span><i>↗</i></a>
+        <a href="https://tip.dokan.sa/turkixg14515" target="_blank" rel="noreferrer"><b>♡</b><span>الدعم</span><i>↗</i></a>
+      </div>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="#home"><img src="/logo.webp" alt=""> TURKIX<span>G1</span></a><span>© 2026 TURKIXG1. ALL RIGHTS RESERVED.</span><span class="made">MADE BY <b>NYX</b></span></footer>
+  <script src="/data.js"></script><script src="/app.js"></script>
+</body></html>
